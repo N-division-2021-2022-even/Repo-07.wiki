@@ -1,1 +1,7 @@
-Design a fully automatic stationary tool which is able to produce the label accurately and perfectly. It should be portable and user-friendly machine and must not exceed the dimensions of 1ft x1ft. It should be able to cut the label within 2 to 3 secs, the budget should not exceed rupees 5000 and it should work for 1 hour continuously. The size of the label should be set manually through LCD display, and the time gap between two successive labels should take 2-3 seconds. The material needed for the label dispenser is Foam Sheet. The product should be ready within 16 weeks. 
+### NEED STATEMENT:
+AUTOMATIC STATIONARY TOOLS [LABEL DISPENSER]
+### 1.1 QUESTION AND ANSWER 
+
+## TABLE 1: QUESTION AND ANSWER 
+|Sl.No|QUESTIONS|ANSWERS|OBJECTIVES/FUNCTIONS/CONSTRAINT|
+|-----|-----------------------|--------------------------|--------------------|
